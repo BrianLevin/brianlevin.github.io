@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>On Track Fitness — Case Study · Brian Levin</title>
+  <meta name="description" content="Case study: the full-stack gym management platform, website, and iOS/Android app Brian Levin built and runs for On Track Fitness.">
+  <meta property="og:title" content="On Track Fitness — Case Study">
+  <meta property="og:image" content="../assets/img/otf/web-home.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2315171c'/><text x='50%' y='54%' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='34' fill='%23f5f3ee'>BL</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Primary">
+      <a class="brand" href="../">Brian Levin<span>.</span></a>
+      <ul>
+        <li><a class="link" href="../#work" aria-current="page">Work</a></li>
+        <li class="hide-sm"><a class="link" href="../#experience">Experience</a></li>
+        <li class="hide-sm"><a class="link" href="../#skills">Skills</a></li>
+        <li><a class="link" href="../#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- Intro -->
+    <section class="cs-hero" style="padding-top:56px">
+      <div class="wrap">
+        <a class="back" href="../#work">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 8H3M7 4L3 8l4 4"/></svg>
+          All work
+        </a>
+        <div class="cs-title">
+          <img src="../assets/img/otf/icon.png" alt="On Track Fitness app icon" width="256" height="256">
+          <div>
+            <p class="eyebrow" style="margin-bottom:8px">Case study · Web + iOS + Android</p>
+            <h1 class="display" style="font-size:clamp(44px,7vw,88px)">On Track Fitness</h1>
+          </div>
+        </div>
+        <p class="lede">
+          On Track Fitness is a boutique gym with locations around Philadelphia. I designed, built, and run the
+          software that operates it: the public website, the member and staff portal, and the native iOS and
+          Android apps members use to book sessions, manage their plan, and unlock the gym doors with their phone.
+        </p>
+        <div class="btn-row" style="margin-top:32px">
+          <a class="btn btn-solid" href="https://on-track-fitness.com" target="_blank" rel="noopener">Visit the website
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 11l6-6M6 5h5v5"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#app">See the app</a>
+        </div>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Sole software developer: architecture, build, deploy, operate</dd></div>
+          <div><dt>Timeline</dt><dd>October 2024 – present</dd></div>
+          <div><dt>Platforms</dt><dd>Web, iOS (App Store), Android (Google Play)</dd></div>
+          <div><dt>Live</dt><dd><a href="https://on-track-fitness.com" target="_blank" rel="noopener">on-track-fitness.com</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Website -->
+    <section id="website" style="padding-top:24px">
+      <div class="wrap">
+        <div class="stage reveal">
+          <div class="browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span>on-track-fitness.com</span></div>
+            <div class="scroll-shot" tabindex="0" aria-label="Scrollable screenshot of the On Track Fitness home page">
+              <img src="../assets/img/otf/web-home-full.jpg" alt="On Track Fitness home page: hero reading 'Your Neighborhood Fitness Community', service cards for Fitness Assessment, Personal Training and Open Gym, and a Visit Us section" width="1440" height="2600" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <div class="split" style="margin-top:72px">
+          <div class="reveal">
+            <p class="eyebrow">01 · The website &amp; portal</p>
+            <h2 class="h2">One web app for prospects, members, trainers, and admins.</h2>
+            <p class="muted">
+              The public site sells assessments, personal training, and 24/7 open-gym memberships. Signing in opens
+              a portal that adapts to the role: members manage plans and payments, trainers manage availability and
+              rosters, and admins see revenue, payroll, and the whole schedule.
+            </p>
+          </div>
+          <ul class="points reveal">
+            <li><b>Booking &amp; scheduling</b><span>Recurring appointments, trainer availability with date overrides, gym tours, and two-way Google Calendar sync.</span></li>
+            <li><b>Subscription billing</b><span>A Stripe engine for per-session pricing, prorated signups, deferred starts, ACH, freezes, plan changes, and refunds.</span></li>
+            <li><b>Payroll &amp; accounting</b><span>Trainer pay calculated from completed sessions, with PTO tracking, bank verification, and revenue/expense reporting.</span></li>
+            <li><b>Multi-brand</b><span>The same backend powers a second wellness business, Forza Wellness, with practitioner booking, room and equipment scheduling, deposits, intake forms, and percentage-based payouts.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule wrap">
+
+    <!-- App -->
+    <section id="app">
+      <div class="wrap">
+        <div class="split" style="margin-bottom:56px">
+          <div class="reveal">
+            <p class="eyebrow">02 · The mobile app</p>
+            <h2 class="h2">Your phone is your key to the gym.</h2>
+            <p class="muted">
+              The React Native / Expo app shares TypeScript packages with the web app: the API client, types,
+              utilities, and design tokens. I wrote native Swift and Kotlin modules around the Kisi SDK so
+              members can hold their phone to the reader and the door opens, on both platforms.
+            </p>
+            <div class="store-badges">
+              <a class="store" href="https://apps.apple.com/us/app/on-track-fitness/id6766339871" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.19-1.72-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.1 8.79.73 1.06 1.6 2.25 2.74 2.2 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.7.71 2.87.69 1.18-.02 1.93-1.08 2.66-2.14.84-1.23 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.32-3.5zM14.18 6.13c.6-.74 1.01-1.76.9-2.78-.87.04-1.93.58-2.55 1.31-.56.65-1.05 1.69-.92 2.69.97.08 1.96-.49 2.57-1.22z"/></svg>
+                <span><small>Download on the</small><strong>App Store</strong></span>
+              </a>
+              <a class="store" href="https://play.google.com/store/apps/details?id=com.brianontrackfitness.mobile" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.7-9.7L3.6 2.3zm10.6 8.8l2.7-2.7L5.3 1.8c-.3-.2-.6-.2-.9-.1l9.8 9.4zm0 1.8l-9.8 9.4c.3.1.6.1.9-.1l11.6-6.6-2.7-2.7zm6.4-2.4l-2.6-1.5-3 3 3 3 2.6-1.5c.8-.5.8-1.6 0-3z"/></svg>
+                <span><small>Get it on</small><strong>Google Play</strong></span>
+              </a>
+            </div>
+          </div>
+          <ul class="points reveal">
+            <li><b>Tap to Unlock</b><span>Bluetooth door access through Kisi, granted and revoked automatically from live membership status.</span></li>
+            <li><b>Book &amp; manage sessions</b><span>See this week’s schedule, book with a trainer at any location, and get instant confirmation.</span></li>
+            <li><b>Plan &amp; wallet</b><span>Next billing date, current plan, sessions this month, and saved payment methods.</span></li>
+            <li><b>Ships over the air</b><span>Built with EAS, released to both stores, and updated in place with OTA updates.</span></li>
+          </ul>
+        </div>
+
+        <div class="stage reveal">
+          <div class="phones">
+            <figure>
+              <div class="phone"><img src="../assets/img/otf/app-1-home.jpg" alt="App home screen with Gym Access, Membership, My Wallet and Appointments tiles and this week's schedule" width="508" height="1100" loading="lazy"></div>
+              <figcaption>Home</figcaption>
+            </figure>
+            <figure>
+              <div class="phone"><img src="../assets/img/otf/app-2-gym-access.jpg" alt="Gym Access screen with the Tap to Unlock toggle switched on" width="508" height="1100" loading="lazy"></div>
+              <figcaption>Tap to Unlock</figcaption>
+            </figure>
+            <figure>
+              <div class="phone"><img src="../assets/img/otf/app-3-booking-confirmed.jpg" alt="Booking Confirmed screen showing location, trainer, date and time" width="508" height="1100" loading="lazy"></div>
+              <figcaption>Booking</figcaption>
+            </figure>
+            <figure>
+              <div class="phone"><img src="../assets/img/otf/app-4-my-plan.jpg" alt="My Plan screen showing next billing date, subscription plan, session cost and next session" width="508" height="1100" loading="lazy"></div>
+              <figcaption>My Plan</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule wrap">
+
+    <!-- Architecture -->
+    <section id="architecture">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">03 · Architecture</p>
+            <h2 class="h2">One monorepo, three clients, one API.</h2>
+          </div>
+          <p class="muted" style="max-width:42ch;margin:0">A Turborepo workspace. Web and mobile share packages, so a billing rule or API type changes in one place.</p>
+        </div>
+
+        <div class="arch reveal">
+          <svg viewBox="0 0 1000 430" role="img" aria-labelledby="arch-t arch-d">
+            <title id="arch-t">System architecture</title>
+            <desc id="arch-d">The React web app and the React Native iOS and Android apps both use shared TypeScript packages and call an Express API on Heroku, backed by PostgreSQL and scheduled jobs. The API integrates with Stripe, Kisi, WorkOS, Google Calendar and Resend.</desc>
+            <defs>
+              <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0 0L10 5L0 10z" fill="#7c7f87"/>
+              </marker>
+            </defs>
+
+            <!-- Clients -->
+            <g font-size="15">
+              <rect x="20" y="40" width="230" height="74" rx="12" fill="#dcefee" stroke="#0b7480"/>
+              <text x="135" y="72" text-anchor="middle" font-weight="600" fill="#15171c">Web app</text>
+              <text x="135" y="95" text-anchor="middle" font-size="13" fill="#4a4d55">React · Vite · TypeScript</text>
+
+              <rect x="20" y="140" width="230" height="74" rx="12" fill="#dcefee" stroke="#0b7480"/>
+              <text x="135" y="172" text-anchor="middle" font-weight="600" fill="#15171c">iOS &amp; Android app</text>
+              <text x="135" y="195" text-anchor="middle" font-size="13" fill="#4a4d55">React Native · Expo · EAS</text>
+
+              <rect x="20" y="240" width="230" height="58" rx="12" fill="#fffdf9" stroke="#dcd8ce" stroke-dasharray="4 4"/>
+              <text x="135" y="266" text-anchor="middle" font-weight="600" fill="#15171c" font-size="14">Native modules</text>
+              <text x="135" y="285" text-anchor="middle" font-size="12.5" fill="#4a4d55">Swift + Kotlin · Kisi SDK</text>
+              <line x1="135" y1="214" x2="135" y2="238" stroke="#7c7f87" stroke-width="1.5" marker-end="url(#ah)"/>
+            </g>
+
+            <!-- Shared packages -->
+            <g font-size="14">
+              <rect x="300" y="40" width="190" height="174" rx="12" fill="#ebe8e0" stroke="#dcd8ce"/>
+              <text x="395" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" letter-spacing="1" fill="#075a63">SHARED PACKAGES</text>
+              <text x="395" y="100" text-anchor="middle" fill="#15171c">api-client</text>
+              <text x="395" y="128" text-anchor="middle" fill="#15171c">types</text>
+              <text x="395" y="156" text-anchor="middle" fill="#15171c">utils</text>
+              <text x="395" y="184" text-anchor="middle" fill="#15171c">design-tokens</text>
+            </g>
+            <line x1="250" y1="77" x2="298" y2="77" stroke="#7c7f87" stroke-width="1.5" marker-end="url(#ah)"/>
+            <line x1="250" y1="177" x2="298" y2="177" stroke="#7c7f87" stroke-width="1.5" marker-end="url(#ah)"/>
+
+            <!-- API -->
+            <g>
+              <rect x="545" y="40" width="200" height="174" rx="12" fill="#15171c"/>
+              <text x="645" y="84" text-anchor="middle" font-weight="600" font-size="16" fill="#f5f3ee">Express API</text>
+              <text x="645" y="108" text-anchor="middle" font-size="13" fill="#b9bbc2">Node.js · Sequelize</text>
+              <text x="645" y="146" text-anchor="middle" font-size="12.5" fill="#7fd0d4">Rate limiting · CORS</text>
+              <text x="645" y="166" text-anchor="middle" font-size="12.5" fill="#7fd0d4">HMAC webhook checks</text>
+              <text x="645" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#8a8d95">HEROKU</text>
+            </g>
+            <line x1="490" y1="127" x2="543" y2="127" stroke="#7c7f87" stroke-width="1.5" marker-end="url(#ah)"/>
+            <text x="516" y="117" text-anchor="middle" font-size="11.5" fill="#7c7f87">REST</text>
+
+            <!-- Data -->
+            <g font-size="14">
+              <rect x="545" y="262" width="95" height="62" rx="10" fill="#fffdf9" stroke="#dcd8ce"/>
+              <text x="592" y="290" text-anchor="middle" font-weight="600" fill="#15171c">Postgres</text>
+              <text x="592" y="309" text-anchor="middle" font-size="12" fill="#4a4d55">data</text>
+              <rect x="650" y="262" width="95" height="62" rx="10" fill="#fffdf9" stroke="#dcd8ce"/>
+              <text x="697" y="290" text-anchor="middle" font-weight="600" fill="#15171c">Jobs</text>
+              <text x="697" y="309" text-anchor="middle" font-size="12" fill="#4a4d55">billing · payroll</text>
+            </g>
+            <line x1="592" y1="214" x2="592" y2="260" stroke="#7c7f87" stroke-width="1.5" marker-end="url(#ah)"/>
+            <line x1="697" y1="214" x2="697" y2="260" stroke="#7c7f87" stroke-width="1.5" marker-end="url(#ah)"/>
+
+            <!-- Integrations -->
+            <g font-size="14">
+              <text x="890" y="30" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" letter-spacing="1" fill="#075a63">INTEGRATIONS</text>
+              <rect x="800" y="42" width="180" height="40" rx="10" fill="#fffdf9" stroke="#dcd8ce"/><text x="890" y="67" text-anchor="middle" fill="#15171c"><tspan font-weight="600">Stripe</tspan> · billing</text>
+              <rect x="800" y="92" width="180" height="40" rx="10" fill="#fffdf9" stroke="#dcd8ce"/><text x="890" y="117" text-anchor="middle" fill="#15171c"><tspan font-weight="600">Kisi</tspan> · door access</text>
+              <rect x="800" y="142" width="180" height="40" rx="10" fill="#fffdf9" stroke="#dcd8ce"/><text x="890" y="167" text-anchor="middle" fill="#15171c"><tspan font-weight="600">WorkOS</tspan> · auth</text>
+              <rect x="800" y="192" width="180" height="40" rx="10" fill="#fffdf9" stroke="#dcd8ce"/><text x="890" y="217" text-anchor="middle" fill="#15171c"><tspan font-weight="600">Google</tspan> · calendar</text>
+              <rect x="800" y="242" width="180" height="40" rx="10" fill="#fffdf9" stroke="#dcd8ce"/><text x="890" y="267" text-anchor="middle" fill="#15171c"><tspan font-weight="600">Resend</tspan> · email</text>
+            </g>
+            <path d="M745 127 H772 V62 H798 M772 112 H798 M772 127 V162 H798 M772 162 V212 H798 M772 212 V262 H798" fill="none" stroke="#7c7f87" stroke-width="1.5"/>
+
+            <!-- Footer note -->
+            <text x="20" y="400" font-family="JetBrains Mono, monospace" font-size="12" fill="#7c7f87">Turborepo · npm workspaces · TypeScript end to end</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Numbers -->
+    <section style="padding-top:0">
+      <div class="wrap">
+        <div class="metric-row reveal">
+          <div><b>15,000+</b><span>facility entries logged through HMAC-verified Kisi webhooks</span></div>
+          <div><b>12,000+</b><span>automated assertions in the billing regression suite</span></div>
+          <div><b>20+</b><span>real billing bugs caught before they reached a customer</span></div>
+          <div><b>100%</b><span>of the gym’s recurring revenue processed by the billing engine</span></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule wrap">
+
+    <!-- Challenges -->
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">04 · Hard parts</p>
+            <h2 class="h2">What made it interesting</h2>
+          </div>
+        </div>
+        <div class="build-grid">
+          <article class="reveal">
+            <span class="num">BILLING</span>
+            <h3 class="h3">Money has to be exactly right</h3>
+            <p>Proration, deferred starts, freezes, and mid-cycle plan changes interact in ways that are easy to get wrong. Every scenario runs through a regression harness on each change, so a refactor can’t quietly overcharge anyone.</p>
+          </article>
+          <article class="reveal">
+            <span class="num">ACCESS</span>
+            <h3 class="h3">The door follows the membership</h3>
+            <p>When a membership lapses, freezes, or renews, door access changes with it. Kisi webhooks are signature-verified, and scheduled jobs keep access state in sync with billing state.</p>
+          </article>
+          <article class="reveal">
+            <span class="num">NATIVE</span>
+            <h3 class="h3">Going below React Native</h3>
+            <p>Phone-as-key needed the Kisi SDK, which has no React Native bindings. I wrote the Swift and Kotlin bridges myself and maintain the native projects by hand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="wrap">
+        <p class="eyebrow">Stack</p>
+        <ul class="tags" style="margin-bottom:56px">
+          <li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>Zustand</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Sequelize</li>
+          <li>React Native</li><li>Expo / EAS</li><li>Swift</li><li>Kotlin</li><li>Turborepo</li><li>Stripe</li><li>Kisi</li><li>WorkOS</li><li>Google Calendar API</li><li>Resend</li><li>Heroku</li><li>Jest</li>
+        </ul>
+
+        <a class="next-project" href="../#work">
+          <div>
+            <p class="eyebrow" style="margin-bottom:8px">Next</p>
+            <span class="h2">More work</span>
+          </div>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h2 class="h2">Want something like this built?</h2>
+        <p class="lede">I’m open to full-stack and mobile roles.</p>
+        <div class="btn-row">
+          <a class="btn btn-solid" href="mailto:bml201095@gmail.com">bml201095@gmail.com</a>
+          <a class="btn btn-ghost" href="tel:+16109376248">(610) 937-6248</a>
+          <a class="btn btn-ghost" href="https://github.com/BrianLevin" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Brian Levin</span>
+      <span><a href="../">Home</a> · <a href="mailto:bml201095@gmail.com">Email</a> · <a href="tel:+16109376248">(610) 937-6248</a></span>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
