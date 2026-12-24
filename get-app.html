@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Get the On Track Fitness app</title>
+  <script>
+    // The QR code on the case study opens this page: send each phone to its own store.
+    var ua = navigator.userAgent;
+    if (/Android/i.test(ua)) {
+      location.replace('https://play.google.com/store/apps/details?id=com.brianontrackfitness.mobile');
+    } else if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) {
+      location.replace('https://apps.apple.com/us/app/on-track-fitness/id6766339871');
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main class="wrap" style="padding-block:96px">
+    <h1 class="h2">Get the On Track Fitness app</h1>
+    <div class="btn-row" style="margin-block:28px">
+      <a class="btn btn-solid" href="https://apps.apple.com/us/app/on-track-fitness/id6766339871">App Store</a>
+      <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.brianontrackfitness.mobile">Google Play</a>
+    </div>
+    <p class="muted"><a href="work/on-track-fitness.html">Back to the case study</a></p>
+  </main>
+</body>
+</html>

@@ -311,6 +311,13 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
 .store small { display: block; font-size: 10.5px; line-height: 1.1; opacity: 0.8; }
 .store strong { display: block; font-size: 17px; line-height: 1.15; font-weight: 600; }
 
+/* QR code: only useful when the page is open on a computer */
+.app-qr { display: flex; align-items: center; gap: 18px; margin-top: 24px; }
+.app-qr img { width: 116px; height: 116px; border-radius: 10px; flex: none; }
+.app-qr p { margin: 0; font-size: 15px; color: var(--ink-2); max-width: 26ch; }
+.app-qr b { display: block; color: var(--ink); font-weight: 500; }
+@media (max-width: 720px), (hover: none) and (pointer: coarse) { .app-qr { display: none; } }
+
 /* Architecture diagram */
 .arch { background: #f2f0ea; border: 1px solid var(--line); border-radius: 20px; padding: clamp(20px, 4vw, 40px); }
 .arch svg { width: 100%; height: auto; }
