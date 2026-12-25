@@ -144,6 +144,8 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
 
 .hero { padding-top: clamp(64px, 9vw, 120px); padding-bottom: clamp(56px, 7vw, 96px); }
 .hero .lede { margin: 28px 0 36px; }
+.hero-intro { display: flex; align-items: center; justify-content: space-between; gap: 48px; }
+.hero-photo { flex: none; width: clamp(180px, 21vw, 240px); margin-top: 28px; border-radius: 50%; border: 1px solid var(--line); }
 
 .hero-meta {
   display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 56px; padding-top: 24px;
@@ -364,6 +366,8 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
 @media (max-width: 720px) {
   body { font-size: 16px; }
   .nav ul { gap: 18px; }
+  .hero-intro { flex-direction: column; align-items: flex-start; gap: 0; }
+  .hero-photo { order: -1; width: 132px; }
   .nav ul li.hide-sm { display: none; }
   .work-grid { grid-template-columns: 1fr; }
   .timeline li { grid-template-columns: 1fr; gap: 6px; }
